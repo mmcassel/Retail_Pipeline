@@ -1,0 +1,13 @@
+# Data files (large; raw data downloaded from UCI)
+data/
+
+# Pipeline database and run logs
+*.db
+logs/
+
+# API key: never upload
+.env
+
+# Jupyter and VS Code housekeeping
+.ipynb_checkpoints/
+.vscode/
