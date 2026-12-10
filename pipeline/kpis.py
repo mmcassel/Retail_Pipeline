@@ -50,3 +50,4 @@ def build_kpis():
 if __name__ == "__main__":
     build_kpis()
     print("KPIs finished. Check logs/pipeline.log")
+    
