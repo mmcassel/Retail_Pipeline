@@ -1,0 +1,22 @@
+WEEKLY SALES REPORT
+Week starting 2010-01-11
+==============================
+
+KEY NUMBERS
+Revenue:              £155,443.79
+Change vs last week:  -6.4%
+Orders:               262
+Customers:            195
+Units Sold:           76,112
+Avg order value:      £593.30
+
+AI BRIEFING
+WEEKLY KPI BRIEFING: WEEK STARTING 11 JANUARY 2010
+
+SUMMARY
+Revenue fell 6.4% to £155,443.79 from the previous week, but it remains well above the £51,672.02 of the week before Christmas-period trading. Orders rose to 262 and customers to 195, but fewer units were sold per order, so average order value dropped to £593.30. Revenue is still below the £251,387.16 of the week starting 14 December.
+
+ANOMALIES
+- Orders: up 31% (from 200 to 262).
+- Units sold: down 20.8% (from 96,054 to 76,112).
+- Average order value: down 28.5% (from £830.05 to £593.30). Customers are buying more often but smaller baskets, which is the likely cause of the falling average. The post-holiday period is a plausible reason for this shift, but the data alone cannot confirm it.

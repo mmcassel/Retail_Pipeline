@@ -12,13 +12,20 @@ Revenue for the week starting 21 December 2009 was £51,672, down sharply from �
 
 The likely reason is the Christmas period. Demand typically drops sharply in the run-up to and through the holiday, and the data does not say whether this week is complete. If it is a partial week, or if trading was reduced over the festive break, that would explain most of the fall. It is worth confirming the week's coverage before drawing conclusions about underlying performance.",claude-haiku-5-5,2026-12-10 18:20:54
 2010-01-04,"SUMMARY
-Revenue recovered strongly this week, rising to £166,010.79 from £51,672.02 the week before. However, it is still well below the £251,387.16 and £234,033.21 of the two weeks before that. Orders (200) are also down on those earlier weeks (486 and 525).
+Revenue for the week starting 4 January 2010 was £166,010.79. That is up 221.3% on the previous week, which fell to £51,672.02, but still well below the two December weeks at £251,387.16 and £234,033.21. Orders, customers and units all rose sharply, and the average order value of £830.05 is the highest of the four weeks.
 
 ANOMALIES
-- Revenue: up 221.3% on the previous week.
-- Orders: up 86.9%, from 107 to 200.
-- Customers: up 213.2%, from 53 to 166.
-- Units sold: up 245.6%, from 27,790 to 96,054.
-- Average order value: up 71.9%, from £482.92 to £830.05.
+- Revenue: up 221.3%, from £51,672.02 to £166,010.79. Likely reason: the previous week's drop of 79.4% suggests a Christmas and New Year slowdown, so this looks like a recovery rather than a new peak.
+- Orders: up from 107 to 200, about 87%. Likely the same holiday rebound.
+- Customers: up from 53 to 166, about 213%. Likely the same holiday rebound.
+- Units: up from 27,790 to 96,054, about 246%. Likely the same holiday rebound.
+- Average order value: up from £482.92 to £830.05, about 72%. Likely the same holiday rebound, though it is worth checking whether a few large orders are driving it.",claude-haiku-5-5,2026-12-11 18:07:49
+2010-01-11,"WEEKLY KPI BRIEFING: WEEK STARTING 11 JANUARY 2010
 
-Likely reason: the week of 21 December probably reflects a slow Christmas period, and this week looks like a post-holiday rebound. The data alone does not confirm this.",claude-haiku-5-5,2026-12-11 17:28:28
+SUMMARY
+Revenue fell 6.4% to £155,443.79 from the previous week, but it remains well above the £51,672.02 of the week before Christmas-period trading. Orders rose to 262 and customers to 195, but fewer units were sold per order, so average order value dropped to £593.30. Revenue is still below the £251,387.16 of the week starting 14 December.
+
+ANOMALIES
+- Orders: up 31% (from 200 to 262).
+- Units sold: down 20.8% (from 96,054 to 76,112).
+- Average order value: down 28.5% (from £830.05 to £593.30). Customers are buying more often but smaller baskets, which is the likely cause of the falling average. The post-holiday period is a plausible reason for this shift, but the data alone cannot confirm it.",claude-haiku-5-5,2026-12-11 18:37:14

@@ -1,19 +1,9 @@
 import logging
 import sqlite3
-from pathlib import Path
 
 import pandas as pd
 
-BASE = Path(__file__).parent.parent
-DB_PATH = BASE / "data" / "pipeline.db"
-LOG_PATH = BASE / "logs" / "pipeline.log"
-REPORTS = BASE / "reports"
-
-logging.basicConfig(
-    filename = LOG_PATH,
-    level = logging.INFO,
-    format = "%(asctime)s | %(levelname)s | %(message)s"
-)
+from config import DB_PATH, REPORTS
 
 def build_reports():
     """Export KPI and summary tables for Excel, and write the latest week's text report"""

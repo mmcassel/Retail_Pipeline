@@ -1,16 +1,8 @@
 import logging
 import sqlite3
-from pathlib import Path
 
-BASE = Path(__file__).parent.parent
-DB_PATH = BASE / "data" / "pipeline.db"
-LOG_PATH = BASE / "logs" / "pipeline.log"
+from config import DB_PATH
 
-logging.basicConfig(
-    filename=LOG_PATH,
-    level=logging.INFO,
-    format="%(asctime)s | %(levelname)s | %(message)s",
-)
 
 KPI_SQL = """
 CREATE TABLE weekly_kpis AS

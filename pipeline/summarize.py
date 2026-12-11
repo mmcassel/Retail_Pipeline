@@ -1,23 +1,15 @@
 import logging
 import sqlite3
-from pathlib import Path
 
 import anthropic
 import pandas as pd
 from dotenv import load_dotenv
 
-BASE = Path(__file__).parent.parent
-DB_PATH = BASE / "data" / "pipeline.db"
-LOG_PATH = BASE / "logs" / "pipeline.log"
-MODEL = "claude-haiku-5-5"
+from config import BASE, DB_PATH
 
 load_dotenv(BASE / ".env")
 
-logging.basicConfig(
-    filename = LOG_PATH,
-    level = logging.INFO,
-    format = "%(asctime)s | %(levelname)s | %(message)s"
-)
+MODEL = "claude-haiku-5-5"
 
 SYSTEM_PROMPT = """You are a retail data analyst writing a weekly KPI briefing for a small UK online gift wholesaler.
 Write in plain English for a business owner, not a data scientist.
@@ -58,7 +50,7 @@ def summarize_latest_week():
         if not summary:
             raise ValueError(f"No text in Claude's reply (stop_reason: {message.stop_reason})")
         if message.stop_reason == "max_tokens":
-            logging.warning(f"AI Summary for week {latest_week} was truncated due to max_tokens.")
+            logging.warning("AI Summary for was truncated due to max_tokens.")
 
         conn.execute(
             "CREATE TABLE IF NOT EXISTS ai_summaries (week_start TEXT PRIMARY KEY, summary TEXT, model TEXT, created_at TEXT)"

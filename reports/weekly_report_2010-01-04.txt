@@ -12,13 +12,11 @@ Avg order value:      £830.05
 
 AI BRIEFING
 SUMMARY
-Revenue recovered strongly this week, rising to £166,010.79 from £51,672.02 the week before. However, it is still well below the £251,387.16 and £234,033.21 of the two weeks before that. Orders (200) are also down on those earlier weeks (486 and 525).
+Revenue for the week starting 4 January 2010 was £166,010.79. That is up 221.3% on the previous week, which fell to £51,672.02, but still well below the two December weeks at £251,387.16 and £234,033.21. Orders, customers and units all rose sharply, and the average order value of £830.05 is the highest of the four weeks.
 
 ANOMALIES
-- Revenue: up 221.3% on the previous week.
-- Orders: up 86.9%, from 107 to 200.
-- Customers: up 213.2%, from 53 to 166.
-- Units sold: up 245.6%, from 27,790 to 96,054.
-- Average order value: up 71.9%, from £482.92 to £830.05.
-
-Likely reason: the week of 21 December probably reflects a slow Christmas period, and this week looks like a post-holiday rebound. The data alone does not confirm this.
+- Revenue: up 221.3%, from £51,672.02 to £166,010.79. Likely reason: the previous week's drop of 79.4% suggests a Christmas and New Year slowdown, so this looks like a recovery rather than a new peak.
+- Orders: up from 107 to 200, about 87%. Likely the same holiday rebound.
+- Customers: up from 53 to 166, about 213%. Likely the same holiday rebound.
+- Units: up from 27,790 to 96,054, about 246%. Likely the same holiday rebound.
+- Average order value: up from £482.92 to £830.05, about 72%. Likely the same holiday rebound, though it is worth checking whether a few large orders are driving it.
