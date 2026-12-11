@@ -22,7 +22,7 @@ logging.basicConfig(
 SYSTEM_PROMPT = """You are a retail data analyst writing a weekly KPI briefing for a small UK online gift wholesaler.
 Write in plain English for a business owner, not a data scientist.
 Use only the numbers provided. Do not invent figures.
-Revenue is in pounds sterling (£).Use plain text only, with no markdown or special formatting (no ** or #).
+Revenue is in pounds sterling (£).Use plain text only, with no markdown or special formatting (no ** or #).Keep the whole briefing under 160 words.
 """
 
 def summarize_latest_week():
@@ -47,7 +47,7 @@ def summarize_latest_week():
         client = anthropic.Anthropic()
         message = client.messages.create(
             model=MODEL,
-            max_tokens=1500,
+            max_tokens=4000,
             system=SYSTEM_PROMPT,
             messages=[{"role": "user", "content": prompt}]
         )
@@ -57,6 +57,8 @@ def summarize_latest_week():
                 summary += block.text
         if not summary:
             raise ValueError(f"No text in Claude's reply (stop_reason: {message.stop_reason})")
+        if message.stop_reason == "max_tokens":
+            logging.warning(f"AI Summary for week {latest_week} was truncated due to max_tokens.")
 
         conn.execute(
             "CREATE TABLE IF NOT EXISTS ai_summaries (week_start TEXT PRIMARY KEY, summary TEXT, model TEXT, created_at TEXT)"
