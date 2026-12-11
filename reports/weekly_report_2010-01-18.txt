@@ -1,0 +1,17 @@
+WEEKLY SALES REPORT
+Week starting 2010-01-18
+==============================
+
+KEY NUMBERS
+Revenue:              £145,909.87
+Change vs last week:  -6.1%
+Orders:               262
+Customers:            219
+Units Sold:           135,354
+Avg order value:      £556.91
+
+AI BRIEFING
+SUMMARY: Revenue for the week starting 18 January 2010 was £145,909.87, down 6.1% from the previous week's £155,443.79. Orders held steady at 262, and customer numbers rose from 195 to 219. Average order value fell to £556.91, from £593.30.
+
+ANOMALIES:
+- Units sold rose 78%, from 76,112 to 135,354, while orders stayed flat at 262. This means each order contained far more items on average. The data doesn't show why. A few large bulk orders are the most likely cause, so check the order records for those.

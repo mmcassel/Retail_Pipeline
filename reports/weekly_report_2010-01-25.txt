@@ -1,0 +1,21 @@
+WEEKLY SALES REPORT
+Week starting 2010-01-25
+==============================
+
+KEY NUMBERS
+Revenue:              £144,932.97
+Change vs last week:  -0.7%
+Orders:               325
+Customers:            255
+Units Sold:           82,894
+Avg order value:      £445.95
+
+AI BRIEFING
+Weekly KPI briefing: week starting 25 January 2010
+
+SUMMARY
+Revenue held roughly steady at £144,932.97, down 0.7% on the previous week and continuing a gradual slide from £166,010.79 in the week of 4 January. Orders and customers both rose, but units sold fell sharply, which pulled average order value down to £445.95.
+
+ANOMALIES
+- Orders rose by 24%, from 262 to 325. The data does not point to a clear cause, and there is no obvious seasonal event in late January.
+- Units fell by 39%, from 135,354 to 82,894. This likely reflects more orders but smaller quantities per order. The previous week may have included a few large bulk orders, but this is an inference the data does not confirm.

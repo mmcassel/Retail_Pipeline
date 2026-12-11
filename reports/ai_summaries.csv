@@ -29,3 +29,15 @@ ANOMALIES
 - Orders: up 31% (from 200 to 262).
 - Units sold: down 20.8% (from 96,054 to 76,112).
 - Average order value: down 28.5% (from £830.05 to £593.30). Customers are buying more often but smaller baskets, which is the likely cause of the falling average. The post-holiday period is a plausible reason for this shift, but the data alone cannot confirm it.",claude-haiku-5-5,2026-12-11 18:37:14
+2010-01-18,"SUMMARY: Revenue for the week starting 18 January 2010 was £145,909.87, down 6.1% from the previous week's £155,443.79. Orders held steady at 262, and customer numbers rose from 195 to 219. Average order value fell to £556.91, from £593.30.
+
+ANOMALIES:
+- Units sold rose 78%, from 76,112 to 135,354, while orders stayed flat at 262. This means each order contained far more items on average. The data doesn't show why. A few large bulk orders are the most likely cause, so check the order records for those.",claude-haiku-5-5,2026-12-11 18:54:00
+2010-01-25,"Weekly KPI briefing: week starting 25 January 2010
+
+SUMMARY
+Revenue held roughly steady at £144,932.97, down 0.7% on the previous week and continuing a gradual slide from £166,010.79 in the week of 4 January. Orders and customers both rose, but units sold fell sharply, which pulled average order value down to £445.95.
+
+ANOMALIES
+- Orders rose by 24%, from 262 to 325. The data does not point to a clear cause, and there is no obvious seasonal event in late January.
+- Units fell by 39%, from 135,354 to 82,894. This likely reflects more orders but smaller quantities per order. The previous week may have included a few large bulk orders, but this is an inference the data does not confirm.",claude-haiku-5-5,2026-12-11 19:02:07
